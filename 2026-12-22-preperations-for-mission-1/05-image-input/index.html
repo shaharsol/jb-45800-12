@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <form id="new-user-form" onsubmit="addUser(event)" class="my-form">
+        <input id="first-name" placeholder="first name" />
+        <br />
+        <input id="last-name" placeholder="last name" />
+        <br />
+        <input id="email" placeholder="email" />
+        <br />
+        <input id="favorite-color" placeholder="favorite color" type="color" />
+        <br />
+        <input id="pic" type="url" placeholder="url of your pic"/>
+        <br />
+        <button>Add User</button>
+        <input type="reset" value="Reset">
+    </form>
+
+
+    <table class="beatiful-table">
+        <thead>
+            <tr>
+                <th>first name</th>
+                <th>last name</th>
+                <th>email</th>
+                <th>pic</th>
+            </tr>
+        </thead>
+        <tbody id="users-table">
+            <tr>
+                <td>yossi</td>
+                <td>cohen</td>
+                <td>yossi@gmail.com</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>eli</td>
+                <td>katz</td>
+                <td>eli@gmail.com</td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
