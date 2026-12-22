@@ -1,0 +1,128 @@
+.beatiful-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #334155;
+}
+
+.beatiful-table th {
+    background: #4f46e5;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 16px 20px;
+}
+
+.beatiful-table td {
+    padding: 14px 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Alternating row colors */
+.beatiful-table tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* Hover effect */
+.beatiful-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.beatiful-table tbody tr:hover {
+    background-color: #eef2ff;
+}
+
+/* Remove last row border */
+.beatiful-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.my-form {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #334155;
+}
+
+/* Labels */
+.my-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* Input fields, dropdowns and textareas */
+.my-form input:not([type="checkbox"]):not([type="radio"]),
+.my-form select,
+.my-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #334155;
+    font: inherit;
+    transition: all 0.2s ease;
+}
+
+/* Focus effect */
+.my-form input:focus,
+.my-form select:focus,
+.my-form textarea:focus {
+    outline: none;
+    border-color: #4f46e5;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+/* Textarea */
+.my-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Placeholder text */
+.my-form ::placeholder {
+    color: #94a3b8;
+}
+
+/* Buttons */
+.my-form button,
+.my-form input[type="submit"] {
+    width: 100%;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Button hover effect */
+.my-form button:hover,
+.my-form input[type="submit"]:hover {
+    background: #4338ca;
+}
+
+/* Checkboxes and radio buttons */
+.my-form input[type="checkbox"],
+.my-form input[type="radio"] {
+    accent-color: #4f46e5;
+}
