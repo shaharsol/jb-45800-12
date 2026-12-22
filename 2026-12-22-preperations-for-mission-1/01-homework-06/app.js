@@ -1,4 +1,5 @@
 function addBarcelona(event) {
+    console.log(event)
     // document.getElementById('b1').classList.add('barcelona')
     event.target.classList.add('barcelona')
 }
