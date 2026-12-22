@@ -1,3 +1,12 @@
+function containsSpecialChars(str) {
+    for (const char of str) {
+        if ('~!@#$%^&*()_+|}{:"?'.includes(char)) {
+            return true
+        }
+    }
+    return false
+}
+
 function addUser(event) {
     // this tells the browser, not to act
     // in the default way, in this case, the browser
@@ -6,7 +15,16 @@ function addUser(event) {
     event.preventDefault()
 
     const firstName = document.getElementById('first-name').value
+    if (containsSpecialChars(firstName)) {
+        alert('first name must not contain special chars')
+        return
+    }
+
     const lastName = document.getElementById('last-name').value
+    if (containsSpecialChars(lastName)) {
+        alert('last name must not contain special chars')
+        return
+    }
     const email = document.getElementById('email').value
     const color = document.getElementById('favorite-color').value
     const pic = document.getElementById('pic').value
