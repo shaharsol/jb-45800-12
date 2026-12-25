@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- defer ensures that the DOM is ready when the script is loaded -->
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <form>
+        <select id="color" onchange="colorSelected()">
+            <option disabled selected value="">please select color</option>
+            <option value="red">red</option>
+            <option value="green">green</option>
+            <option value="blue">blue</option>
+            <option value="yellow">yellow</option>
+        </select>
+    </form>
+</body>
+</html>
